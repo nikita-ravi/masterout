@@ -11,7 +11,7 @@ javidalakbarli@gwmail.gwu.edu ([Javid Alakbarli](https://github.com/1javid))
 
 saadm@gwmail.gwu.edu ([fibonacci-2](https://github.com/fibonacci-2))  
 chqiu@gwmail.gwu.edu ([AmCh-Q](https://github.com/AmCh-Q))  
-nikitaravi@gwmail.gwu.edu ([Nikita Ravi](https://github.com/nikita-ravi))  
+nikitar@gwmail.gwu.edu ([Nikita Ravi](https://github.com/nikita-ravi))  
 
 ---
 
